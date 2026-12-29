@@ -1,2 +1,0 @@
-"# uas" 
-"Lagi belajar UAS" 
